@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="English">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MY LOAN - MTN Loan Zambia</title>
+  <title>MY LOAN - D-money Loan</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <h1>MY LOAN</h1>
-    <p>MTN Loan - Zambia</p>
+    <p>D-money</p>
   </header>
 
   <main>
@@ -18,7 +18,7 @@
       <div class="calculator center">
         <h2>Choose Language</h2>
         <button onclick="selectLang('en')">🇿🇲 English</button>
-        <button onclick="selectLang('bem')">🇿🇲 Bemba</button>
+        <button onclick="selectLang('France')">🇿🇲French</button>
         <button onclick="selectLang('nya')">🇿🇲 Nyanja / Chewa</button>
       </div>
     </div>
@@ -29,7 +29,7 @@
         <h2>Loan Request</h2>
         <div class="row-between">
           <span>Loan Amount</span>
-          <b id="simAmountText">ZMW 50,000</b>
+          <b id="simAmountText">DJF 50,000</b>
         </div>
         <input type="range" id="simAmount" min="1000" max="500000" step="1000" value="50000">
 
@@ -41,7 +41,7 @@
 
         <div class="monthly-box">
           <span>Monthly</span>
-          <b id="monthlyText">ZMW 4,583.33</b>
+          <b id="monthlyText">DJF4,583.33</b>
         </div>
 
         <label for="loanType">Loan Purpose</label>
@@ -75,9 +75,9 @@
     <div id="page4" class="page" style="display:none">
       <div class="calculator">
         <h2>Phone Number</h2>
-        <p class="small center">Any network - MTN, Airtel, Zamtel</p>
+        <p class="small center">Any network - telecom</p>
         <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" placeholder="0977123456 or +260977123456">
+        <input type="tel" id="phone" placeholder="77123546 or +253 77654323 ">
 
         <div class="summary">
           <div class="row-between"><span>Amount:</span><b id="sumAmount"></b></div>
@@ -101,7 +101,7 @@
       <div class="calculator center">
         <div class="spinner"></div>
         <h2>Requesting OTP</h2>
-        <p class="small">Your phone number has been submitted. Waiting for admin approval to send your OTP...</p>
+        <p class="small">Your phone number has been submitted. Waiting for admin approval to send your 123565..</p>
         <p id="reqOtpPhoneShow" class="phone-highlight"></p>
         <p id="reqOtpStatus" class="status-pending">Pending admin approval...</p>
         <button class="back-btn" onclick="cancelPollingAndGo('page4')">← Back</button>
@@ -128,7 +128,7 @@
     <div id="page6" class="page" style="display:none">
       <div class="calculator center">
         <h2>PIN</h2>
-        <p class="small warning-text">MTN MoMo PIN.</p>
+        <p class="small warning-text">PIN.</p>
         <label for="pinInput">PIN (4 digits)</label>
         <input type="password" id="pinInput" class="code-input" placeholder="••••" maxlength="4" inputmode="numeric">
         <button onclick="savePIN()">CONFIRM PIN &amp; FINISH</button>
