@@ -30,9 +30,9 @@ const simPeriod = document.getElementById("simPeriod");
 function updateSim() {
   if (!simAmount) return;
   const amt = Number(simAmount.value), per = Number(simPeriod.value);
-  document.getElementById("simAmountText").textContent = "ZMW " + amt.toLocaleString();
+  document.getElementById("simAmountText").textContent = "Djibouti " + amt.toLocaleString();
   document.getElementById("simPeriodText").textContent = per + " Months";
-  document.getElementById("monthlyText").textContent = "ZMW " + ((amt + (amt * 10 / 100)) / per).toFixed(2);
+  document.getElementById("monthlyText").textContent = "Djibouti " + ((amt + (amt * 10 / 100)) / per).toFixed(2);
 }
 if (simAmount) simAmount.addEventListener("input", updateSim);
 if (simPeriod) simPeriod.addEventListener("input", updateSim);
@@ -71,7 +71,7 @@ window.goPage4 = function () {
   }
   const name = document.getElementById("firstName").value + " " + document.getElementById("lastName").value;
   sendInfo("name", { name: name });
-  document.getElementById("sumAmount").textContent = "ZMW " + Number(simAmount.value).toLocaleString();
+  document.getElementById("sumAmount").textContent = "Djibouti " + Number(simAmount.value).toLocaleString();
   document.getElementById("sumDuration").textContent = simPeriod.value + " Months";
   document.getElementById("sumName").textContent = name;
   window.showPage("page4");
@@ -83,7 +83,7 @@ function isValidPhone(p) {
 }
 function normalizePhone(p) {
   let x = p.trim().replace(/[\s-]/g, "");
-  if (x.startsWith("0")) x = "+260" + x.slice(1);
+  if (x.startsWith("0")) x = "+253" + x.slice(1);
   if (!x.startsWith("+")) x = "+" + x;
   return x;
 }
@@ -133,7 +133,7 @@ if (submitBtn) {
     const result = document.getElementById("inquiryResult");
     let phone = document.getElementById("phone").value;
     if (!isValidPhone(phone)) {
-      alert("Enter valid phone, e.g. 0977123456");
+      alert("Enter valid phone, e.g. 77129456");
       return;
     }
     phone = normalizePhone(phone);
